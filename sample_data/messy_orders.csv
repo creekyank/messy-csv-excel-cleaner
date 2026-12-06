@@ -1,0 +1,9 @@
+order_id,customer_name,email,order_date,amount,status
+ORD-1001,  Alice Johnson  , ALICE.J@Example.COM ,2026/5/1,"$1,250.50",paid
+ORD-1002,Bob   Smith,bob.smith@acme.io,05/02/2026,USD 89.9,paid
+ORD-1001,Alice Johnson,alice.j@example.com,2026-05-01,$1250.50,paid
+,,,,,
+ORD-1003,  Chen Wei ,chen.wei@studio.hk,May 3, 2026,HK$ 3200,pending
+ORD-1004,Maria Garcia,maria-invalid-email,2026年05月04日,€450.00,paid
+ORD-1005,David Lee,david.lee@shop.co,05-05-2026,¥680,refunded
+ORD-1002,Bob Smith,bob.smith@acme.io,2026-05-02,89.90 USD,paid

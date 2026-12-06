@@ -17,6 +17,8 @@ Turn chaotic e-commerce, finance, and CRM spreadsheets into **clean, deduplicate
 ## Quick Start / 快速运行（1 秒看效果）
 
 ```bash
+git clone https://github.com/creekyank/messy-csv-excel-cleaner.git
+cd messy-csv-excel-cleaner
 python cleaner.py sample_data/messy_orders.csv -o demo_output
 ```
 
@@ -26,6 +28,9 @@ Outputs generated in `demo_output/`:
 3. `audit_report.html` — Standalone dark-mode HTML dashboard showing before/after fixes & missing values.
 
 > Need `.xlsx` Excel input support? Install `pip install openpyxl` and pass any `.xlsx` file directly.
+
+### Related Free Tool
+- **[Bilingual Invoice & Quote Studio](https://github.com/creekyank/bilingual-invoice-studio)** ([Live Demo](https://creekyank.github.io/bilingual-invoice-studio/)) — 100% offline single-file HTML5 freelancer quote & invoice generator with 50% deposit calculator.
 
 ## Automated Tests / 自动化测试
 

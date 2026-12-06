@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Offline CSV Cleaner &amp; Deduplicator (No Upload) | 离线 CSV 表格清洗工具</title>
+  <meta name="description" content="Clean messy CSV files 100% locally in your browser with zero server uploads. Remove duplicates, strip blank rows, standardize mixed dates (YYYY-MM-DD), clean currency symbols ($/€/£/¥/HK$), lowercase emails, and download a clean CSV + audit summary instantly.">
+  <meta name="keywords" content="free csv cleaner online, offline csv deduplicator, clean csv without uploading, normalize csv dates currencies, ecommerce spreadsheet cleaner, 免费离线CSV清洗, 表格去重工具">
+  <meta property="og:title" content="Messy CSV Cleaner — 100% Private Browser Tool (Zero Uploads)">
+  <meta property="og:description" content="Drag &amp; drop messy CSV files to remove duplicates, fix dates &amp; currencies, and inspect data quality — 100% offline in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://creekyank.github.io/messy-csv-excel-cleaner/">
+  <link rel="canonical" href="https://creekyank.github.io/messy-csv-excel-cleaner/">
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #111827;
+      --panel2: #0f172a;
+      --border: #1f2937;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --blue: #38bdf8;
+      --accent: #2563eb;
+      --green: #34d399;
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 22px 16px 48px; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    h1 { margin: 0; font-size: 22px; }
+    .sub { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 9px; border: 1px solid #334155; background: var(--panel); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; }
+    .btn:hover { border-color: var(--blue); }
+    .btn-primary { background: var(--accent); border-color: #3b82f6; color: #fff; }
+    .btn-kofi { background: #e11d48; border-color: #fb7185; color: #fff; }
+    .dropzone {
+      border: 2px dashed #334155;
+      border-radius: 14px;
+      padding: 28px 18px;
+      text-align: center;
+      background: var(--panel);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      margin-bottom: 16px;
+    }
+    .dropzone.over { border-color: var(--blue); background: #0f213d; }
+    .opts { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 16px; font-size: 13px; }
+    select { background: var(--panel2); color: var(--ink); border: 1px solid #334155; border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .kpi { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+    .kpi .l { font-size: 12px; color: var(--muted); }
+    .kpi .v { font-size: 22px; font-weight: 800; color: var(--blue); margin-top: 3px; }
+    .kpi .v.g { color: var(--green); }
+    .kpi .v.a { color: var(--amber); }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; }
+    .table-wrap { overflow-x: auto; max-height: 360px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 7px 9px; text-align: left; white-space: nowrap; }
+    th { color: var(--muted); position: sticky; top: 0; background: var(--panel); }
+    code { background: #020617; padding: 2px 6px; border-radius: 5px; font-size: 12px; }
+    .cta-box { background: linear-gradient(135deg, #172554, #1e1b4b); border: 1px solid #3b82f6; border-radius: 14px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Messy CSV Cleaner &amp; Data Audit Tool</h1>
+        <div class="sub">100% Private Browser Processing — Your files never leave your computer. | 100% 本地离线清洗，不上传服务器。</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn" onclick="loadSample()">Load Messy Sample CSV</button>
+        <a class="btn" href="https://github.com/creekyank/messy-csv-excel-cleaner" target="_blank" rel="noopener">GitHub CLI</a>
+        <a class="btn btn-kofi" href="https://ko-fi.com/s/3c079f6410" target="_blank" rel="noopener">Get Python Batch Kit ($15)</a>
+      </div>
+    </header>
+
+    <div id="dropzone" class="dropzone" onclick="document.getElementById('file-input').click()">
+      <strong style="font-size:15px;">Drop a messy .CSV file here, or click to select</strong>
+      <div class="sub" style="margin-top:6px;">Automatically removes blank rows &amp; duplicates, trims whitespace, standardizes dates (YYYY-MM-DD), cleans currency symbols ($/€/£/¥/HK$), and flags invalid emails.</div>
+      <input id="file-input" type="file" accept=".csv,.tsv,.txt" style="display:none" onchange="handleFile(event)">
+    </div>
+
+    <div class="opts">
+      <label>Dedup Key:
+        <select id="dedup-col" onchange="runClean()"><option value="__ALL__">Full Row (Auto)</option></select>
+      </label>
+      <label><input id="opt-dates" type="checkbox" checked onchange="runClean()"> Standardize Dates</label>
+      <label><input id="opt-cur" type="checkbox" checked onchange="runClean()"> Clean Currencies</label>
+      <label><input id="opt-email" type="checkbox" checked onchange="runClean()"> Normalize Emails</label>
+      <button class="btn btn-primary" id="btn-dl-clean" disabled onclick="downloadCsv(cleanedCsvText, 'cleaned.csv')">Download cleaned.csv</button>
+      <button class="btn" id="btn-dl-dup" disabled onclick="downloadCsv(dupCsvText, 'duplicates_removed.csv')">Download duplicates.csv</button>
+    </div>
+
+    <div class="grid">
+      <div class="kpi"><div class="l">Raw Rows</div><div class="v" id="k-raw">0</div></div>
+      <div class="kpi"><div class="l">Clean Rows Output</div><div class="v g" id="k-clean">0</div></div>
+      <div class="kpi"><div class="l">Duplicates Removed</div><div class="v a" id="k-dup">0</div></div>
+      <div class="kpi"><div class="l">Empty Rows Dropped</div><div class="v" id="k-empty">0</div></div>
+      <div class="kpi"><div class="l">Dates Standardized</div><div class="v" id="k-dates">0</div></div>
+      <div class="kpi"><div class="l">Currencies Cleaned</div><div class="v" id="k-cur">0</div></div>
+      <div class="kpi"><div class="l">Invalid Emails</div><div class="v a" id="k-bad-email">0</div></div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin:0 0 8px;font-size:15px;">Cleaned Preview (First 50 Rows)</h2>
+      <div class="table-wrap"><table id="preview-tbl"><thead></thead><tbody><tr><td style="color:var(--muted);">Click "Load Messy Sample CSV" or drop your own CSV file above to see instant cleaning.</td></tr></tbody></table></div>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <strong style="font-size:15px;">Need to automate 100+ Excel (.xlsx) &amp; CSV files on a schedule with full HTML Audit Reports?</strong>
+        <div class="sub" style="margin-top:4px;">Grab the zero-dependency Python Batch Automation Kit (includes source code, unit tests, CLI &amp; HTML Audit Report generator). Also try our free <a href="https://creekyank.github.io/bilingual-invoice-studio/" style="color:var(--blue);">Bilingual Invoice Studio</a>.</div>
+      </div>
+      <a class="btn btn-kofi" href="https://ko-fi.com/s/3c079f6410" target="_blank" rel="noopener">Get Ready-to-Run Python Kit ($15)</a>
+    </div>
+  </div>
+
+  <script>
+    const SAMPLE_CSV = `order_id,customer_name,email,order_date,amount,status
+ORD-1001,  Alice Johnson  , ALICE.J@Example.COM ,2026/5/1,"$1,250.50",paid
+ORD-1002,Bob   Smith,bob.smith@acme.io,05/02/2026,USD 89.9,paid
+ORD-1001,Alice Johnson,alice.j@example.com,2026-05-01,$1250.50,paid
+,,,,,
+ORD-1003,  Chen Wei ,chen.wei@studio.hk,May 3, 2026,HK$ 3200,pending
+ORD-1004,Maria Garcia,maria-invalid-email,2026年05月04日,€450.00,paid
+ORD-1005,David Lee,david.lee@shop.co,05-05-2026,¥680,refunded
+ORD-1002,Bob Smith,bob.smith@acme.io,2026-05-02,89.90 USD,paid`;
+
+    let rawHeaders = [];
+    let rawRows = [];
+    let cleanedCsvText = "";
+    let dupCsvText = "";
+
+    function esc(s) {
+      return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    }
+
+    function parseCsv(text) {
+      const rows = [];
+      let row = [], cell = "", inQuotes = false;
+      const clean = text.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+      for (let i = 0; i < clean.length; i++) {
+        const ch = clean[i];
+        if (inQuotes) {
+          if (ch === '"' && clean[i + 1] === '"') { cell += '"'; i++; }
+          else if (ch === '"') { inQuotes = false; }
+          else { cell += ch; }
+        } else {
+          if (ch === '"') { inQuotes = true; }
+          else if (ch === ",") { row.push(cell); cell = ""; }
+          else if (ch === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+          else { cell += ch; }
+        }
+      }
+      if (cell.length || row.length) { row.push(cell); rows.push(row); }
+      return rows.filter(r => r.length > 0);
+    }
+
+    function toCsv(headers, rows) {
+      const q = v => {
+        const s = String(v ?? "");
+        return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+      };
+      return [headers.map(q).join(","), ...rows.map(r => headers.map(h => q(r[h])).join(","))].join("\n");
+    }
+
+    function normDate(val) {
+      const s = val.trim();
+      if (!s) return [s, false];
+      let m = s.match(/^(\d{4})[\/.\-年](\d{1,2})[\/.\-月](\d{1,2})日?$/);
+      if (m) {
+        const iso = `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`;
+        return [iso, iso !== s];
+      }
+      m = s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
+      if (m) {
+        const iso = `${m[3]}-${m[1].padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+        return [iso, iso !== s];
+      }
+      const d = new Date(s);
+      if (!isNaN(d.getTime()) && /[A-Za-z]/.test(s)) {
+        const iso = d.toISOString().slice(0, 10);
+        return [iso, iso !== s];
+      }
+      return [s, false];
+    }
+
+    function normCurrency(val) {
+      const s = val.trim();
+      if (!s) return [s, "", false];
+      const m = s.match(/^(?:(US\$|HK\$|USD|EUR|GBP|HKD|CNY|RMB|\$|€|£|¥|￥)\s*)?([+-]?\d{1,3}(?:,\d{3})*(?:\.\d+)?|[+-]?\d+(?:\.\d+)?)(?:\s*(USD|EUR|GBP|HKD|CNY|RMB))?$/i);
+      if (!m) return [s, "", false];
+      const map = { "$": "USD", "us$": "USD", "hk$": "HKD", "€": "EUR", "£": "GBP", "¥": "CNY", "￥": "CNY", "rmb": "CNY" };
+      const rawCode = (m[1] || m[3] || "").toLowerCase();
+      const code = map[rawCode] || rawCode.toUpperCase();
+      const num = parseFloat(m[2].replace(/,/g, "")).toFixed(2);
+      return [num, code, num !== s || Boolean(rawCode)];
+    }
+
+    function loadCsvText(text) {
+      const matrix = parseCsv(text);
+      if (matrix.length < 2) return;
+      rawHeaders = matrix[0].map(h => h.trim());
+      rawRows = matrix.slice(1).map(r => {
+        const obj = {};
+        rawHeaders.forEach((h, idx) => { obj[h] = (r[idx] || ""); });
+        return obj;
+      });
+      const sel = document.getElementById("dedup-col");
+      sel.innerHTML = `<option value="__ALL__">Full Row (Auto)</option>` + rawHeaders.map(h => `<option value="${esc(h)}">${esc(h)}</option>`).join("");
+      const autoKey = rawHeaders.find(h => ["order_id", "id", "invoice_no", "email"].includes(h.toLowerCase()));
+      if (autoKey) sel.value = autoKey;
+      runClean();
+    }
+
+    function runClean() {
+      if (!rawHeaders.length) return;
+      const keyCol = document.getElementById("dedup-col").value;
+      const fixDates = document.getElementById("opt-dates").checked;
+      const fixCur = document.getElementById("opt-cur").checked;
+      const fixEmail = document.getElementById("opt-email").checked;
+
+      const dateCols = new Set(rawHeaders.filter(h => /date|time|created|日期/i.test(h)));
+      const curCols = new Set(rawHeaders.filter(h => /amount|price|total|cost|revenue|金额|单价/i.test(h)));
+      const emailCols = new Set(rawHeaders.filter(h => /email|mail|邮箱/i.test(h)));
+      const emailRe = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
+
+      const outHeaders = [...rawHeaders];
+      if (fixCur) {
+        for (const c of curCols) {
+          if (!outHeaders.includes(c + "_currency")) outHeaders.push(c + "_currency");
+        }
+      }
+
+      let emptyDropped = 0, dupRemoved = 0, datesFixed = 0, curFixed = 0, badEmails = 0;
+      const seen = new Set(), cleaned = [], dups = [];
+
+      for (const r of rawRows) {
+        if (rawHeaders.every(h => !String(r[h] || "").trim())) { emptyDropped++; continue; }
+        const nr = {};
+        for (const h of rawHeaders) {
+          let v = String(r[h] || "").replace(/[\r\n\t]+/g, " ").trim().replace(/\s{2,}/g, " ");
+          if (fixDates && dateCols.has(h) && v) {
+            const [d, ch] = normDate(v);
+            if (ch) datesFixed++;
+            v = d;
+          }
+          if (fixCur && curCols.has(h) && v) {
+            const [num, code, ch] = normCurrency(v);
+            if (ch) curFixed++;
+            v = num;
+            nr[h + "_currency"] = code;
+          }
+          if (fixEmail && emailCols.has(h) && v) {
+            v = v.toLowerCase().replace(/\s+/g, "");
+            if (!emailRe.test(v)) badEmails++;
+          }
+          nr[h] = v;
+        }
+        const key = keyCol === "__ALL__"
+          ? rawHeaders.map(h => (nr[h] || "").toLowerCase()).join("|")
+          : (nr[keyCol] || "").toLowerCase();
+        if (seen.has(key)) { dupRemoved++; dups.push(nr); continue; }
+        seen.add(key);
+        cleaned.push(nr);
+      }
+
+      document.getElementById("k-raw").textContent = rawRows.length;
+      document.getElementById("k-clean").textContent = cleaned.length;
+      document.getElementById("k-dup").textContent = dupRemoved;
+      document.getElementById("k-empty").textContent = emptyDropped;
+      document.getElementById("k-dates").textContent = datesFixed;
+      document.getElementById("k-cur").textContent = curFixed;
+      document.getElementById("k-bad-email").textContent = badEmails;
+
+      cleanedCsvText = "\uFEFF" + toCsv(outHeaders, cleaned);
+      dupCsvText = "\uFEFF" + toCsv(outHeaders, dups);
+      document.getElementById("btn-dl-clean").disabled = false;
+      document.getElementById("btn-dl-dup").disabled = dups.length === 0;
+
+      const tbl = document.getElementById("preview-tbl");
+      tbl.querySelector("thead").innerHTML = "<tr>" + outHeaders.map(h => `<th>${esc(h)}</th>`).join("") + "</tr>";
+      tbl.querySelector("tbody").innerHTML = cleaned.slice(0, 50).map(r =>
+        "<tr>" + outHeaders.map(h => `<td>${esc(r[h] || "")}</td>`).join("") + "</tr>"
+      ).join("") || `<tr><td colspan="${outHeaders.length}">No rows</td></tr>`;
+    }
+
+    function loadSample() { loadCsvText(SAMPLE_CSV); }
+    function handleFile(ev) {
+      const f = ev.target.files && ev.target.files[0];
+      if (!f) return;
+      const reader = new FileReader();
+      reader.onload = () => loadCsvText(reader.result);
+      reader.readAsText(f);
+    }
+    function downloadCsv(content, filename) {
+      const blob = new Blob([content], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      a.click();
+    }
+
+    const dz = document.getElementById("dropzone");
+    dz.addEventListener("dragover", e => { e.preventDefault(); dz.classList.add("over"); });
+    dz.addEventListener("dragleave", () => dz.classList.remove("over"));
+    dz.addEventListener("drop", e => {
+      e.preventDefault(); dz.classList.remove("over");
+      const f = e.dataTransfer.files && e.dataTransfer.files[0];
+      if (f) { const r = new FileReader(); r.onload = () => loadCsvText(r.result); r.readAsText(f); }
+    });
+  </script>
+</body>
+</html>

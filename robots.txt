@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://creekyank.github.io/messy-csv-excel-cleaner/sitemap.xml

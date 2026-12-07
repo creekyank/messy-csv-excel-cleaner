@@ -61,9 +61,191 @@
     code { background: #020617; padding: 2px 6px; border-radius: 5px; font-size: 12px; }
     .cta-box { background: linear-gradient(135deg, #172554, #1e1b4b); border: 1px solid #3b82f6; border-radius: 14px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
   </style>
+<!-- ZP_HEAD_START -->
+  <link rel="alternate" hreflang="en" href="https://tools.zanpath.com/csv-cleaner/?lang=en">
+  <link rel="alternate" hreflang="es" href="https://tools.zanpath.com/csv-cleaner/?lang=es">
+  <link rel="alternate" hreflang="pt" href="https://tools.zanpath.com/csv-cleaner/?lang=pt">
+  <link rel="alternate" hreflang="fr" href="https://tools.zanpath.com/csv-cleaner/?lang=fr">
+  <link rel="alternate" hreflang="de" href="https://tools.zanpath.com/csv-cleaner/?lang=de">
+  <link rel="alternate" hreflang="it" href="https://tools.zanpath.com/csv-cleaner/?lang=it">
+  <link rel="alternate" hreflang="id" href="https://tools.zanpath.com/csv-cleaner/?lang=id">
+  <link rel="alternate" hreflang="ja" href="https://tools.zanpath.com/csv-cleaner/?lang=ja">
+  <link rel="alternate" hreflang="ko" href="https://tools.zanpath.com/csv-cleaner/?lang=ko">
+  <link rel="alternate" hreflang="x-default" href="https://tools.zanpath.com/csv-cleaner/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Messy CSV & Excel Cleaner", "url": "https://creekyank.github.io/messy-csv-excel-cleaner/", "description": "Drag & drop chaotic CSV spreadsheets locally to deduplicate rows, normalize dates & currencies, and download clean CSVs with zero upload.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": ["en", "es", "pt", "fr", "de", "it", "id", "ja", "ko"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Zanpath", "url": "https://www.zanpath.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this tool really 100% offline and private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All calculations, conversions, and file processing run strictly inside your browser memory with zero server uploads and zero tracking."}}, {"@type": "Question", "name": "How does the offline download keep my chosen language?", "acceptedAnswer": {"@type": "Answer", "text": "Click the Download Offline Tool button in the top bar. It packages a single self-contained HTML file locked to the exact language currently displayed on your screen, ready to run offline with no internet."}}, {"@type": "Question", "name": "Can I switch between all 9 Zanpath languages offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both the web portal and every downloaded offline tool include the full 9-language selector (EN, ES, PT, FR, DE, IT, ID, JA, KO)."}}]}</script>
+
+<style id="zp-sky-theme">
+:root {
+  --bg: #e0f2fe !important;
+  --bg-top: #e0f2fe !important;
+  --bg-mid: #f0f9ff !important;
+  --bg-bot: #dbeefe !important;
+  --panel: rgba(255, 255, 255, 0.90) !important;
+  --panel2: #f0f9ff !important;
+  --card: #ffffff !important;
+  --border: #bae6fd !important;
+  --ink: #0c2d48 !important;
+  --muted: #3d6480 !important;
+  --blue: #0284c7 !important;
+  --accent: #0284c7 !important;
+  --accent-soft: #e0f2fe !important;
+  --green: #059669 !important;
+  --amber: #d97706 !important;
+  --red: #dc2626 !important;
+}
+html, body {
+  background: linear-gradient(180deg, #e0f2fe 0%, #f0f9ff 48%, #dbeefe 100%) !important;
+  color: #0c2d48 !important;
+  min-height: 100vh;
+}
+.topbar, header, .header-bar, .nav-bar {
+  background: rgba(255, 255, 255, 0.78) !important;
+  border-color: #bae6fd !important;
+  color: #0c2d48 !important;
+}
+.panel, .card, .box, .section, .hero, .tool-card, .metric, .kpi, .stat-card, .stat, .cta, .cta-box, .upsell, .promo, .pro-box, .banner {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: #bae6fd !important;
+  color: #0c2d48 !important;
+  box-shadow: 0 8px 24px rgba(2, 132, 199, 0.06);
+}
+.cta, .cta-box, .upsell, .promo, .pro-box {
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%) !important;
+  border: 1px solid #7dd3fc !important;
+}
+.cta *, .cta-box *, .upsell *, .promo *, .pro-box * {
+  color: #0c2d48 !important;
+}
+.cta a, .cta-box a, .upsell a, .promo a, .pro-box a {
+  color: #0369a1 !important;
+}
+input:not([type="color"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+textarea, select {
+  background: #ffffff !important;
+  color: #0c2d48 !important;
+  border: 1px solid #93c5fd !important;
+}
+pre, code, .output, .diff-out, .code-box {
+  background: #f8fcff !important;
+  color: #0c2d48 !important;
+  border-color: #bae6fd !important;
+}
+table, th, td {
+  border-color: #bae6fd !important;
+  color: #0c2d48 !important;
+}
+th {
+  background: #e0f2fe !important;
+  color: #0369a1 !important;
+}
+tr:nth-child(even) td {
+  background: #f8fcff;
+}
+a { color: #0284c7; }
+button:not(.primary):not(.btn-primary):not(.danger):not(.zp-btn-primary):not(.zp-dl-btn),
+.btn:not(.primary):not(.btn-primary):not(.danger):not(.zp-btn-primary) {
+  background: #ffffff !important;
+  color: #0369a1 !important;
+  border: 1px solid #7dd3fc !important;
+}
+button:not(.primary):not(.btn-primary):not(.danger):not(.zp-btn-primary):not(.zp-dl-btn):hover,
+.btn:not(.primary):not(.btn-primary):not(.danger):not(.zp-btn-primary):hover {
+  background: #e0f2fe !important;
+}
+button.primary, .btn.primary, .btn-primary, .zp-btn-primary {
+  background: linear-gradient(135deg, #0284c7, #0ea5e9) !important;
+  color: #ffffff !important;
+  border: 1px solid #0284c7 !important;
+}
+.dropzone, .drop-zone, .upload-zone {
+  background: #f0f9ff !important;
+  border-color: #38bdf8 !important;
+  color: #0369a1 !important;
+}
+.tab.active, .pill.active, .chip.active {
+  background: #0284c7 !important;
+  color: #ffffff !important;
+  border-color: #0284c7 !important;
+}
+/* Zanpath Unified Top Nav */
+.zp-nav {
+  position: sticky; top: 0; z-index: 9999;
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(2, 132, 199, 0.16);
+  box-shadow: 0 4px 20px rgba(2, 132, 199, 0.06);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Noto Sans JP", "Noto Sans KR", sans-serif;
+}
+.zp-nav-inner {
+  max-width: 1200px; margin: 0 auto; padding: 10px 16px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}
+.zp-brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: #0c2d48 !important; font-weight: 800; font-size: 16px; }
+.zp-brand-pill { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 999px; }
+.zp-nav-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.zp-nav-link { font-size: 12.5px; font-weight: 700; color: #0369a1 !important; text-decoration: none; padding: 5px 9px; border-radius: 8px; transition: background .15s; }
+.zp-nav-link:hover { background: #e0f2fe; }
+.zp-fortune-pill {
+  background: linear-gradient(135deg, #0f3d2e, #1a5542) !important;
+  color: #ecfdf5 !important;
+  padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; text-decoration: none;
+  box-shadow: 0 4px 12px rgba(15, 61, 46, 0.16);
+}
+.zp-dl-btn {
+  background: linear-gradient(135deg, #0284c7, #0ea5e9) !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 6px 13px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.22);
+}
+.zp-dl-btn:hover { background: linear-gradient(135deg, #0369a1, #0284c7) !important; }
+.zp-lang-select {
+  background: #ffffff !important;
+  color: #0c2d48 !important;
+  border: 1px solid #7dd3fc !important;
+  border-radius: 9px; padding: 5px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+  width: auto !important;
+}
+.zp-toast {
+  position: fixed; bottom: 20px; right: 20px; z-index: 10000;
+  background: #0c2d48; color: #f0f9ff; padding: 11px 16px; border-radius: 12px;
+  font-size: 13px; font-weight: 600; box-shadow: 0 10px 28px rgba(12, 45, 72, 0.28);
+  display: none; max-width: 360px;
+}
+@media print {
+  .no-print, .zp-nav, .zp-footer-wrap, .zp-toast { display: none !important; }
+  html, body { background: #ffffff !important; }
+}
+</style>
+
+<!-- ZP_HEAD_END -->
 </head>
 <body>
-  <div class="wrap">
+<!-- ZP_TOP_START -->
+<nav class="zp-nav no-print" aria-label="Zanpath Tools Navigation">
+  <div class="zp-nav-inner">
+    <a class="zp-brand zp-portal-link" href="/">
+      <span style="display:inline-flex;width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,#0284c7,#38bdf8);color:#fff;align-items:center;justify-content:center;font-weight:900;font-size:15px;">Z</span>
+      <span>Zanpath</span>
+      <span class="zp-brand-pill" data-zp-chrome="brand_sub">Offline Tools</span>
+    </a>
+    <div class="zp-nav-actions">
+      <a class="zp-nav-link zp-portal-link" href="/" data-zp-chrome="all_tools">All 22 Tools</a>
+      <a class="zp-nav-link" href="https://ko-fi.com/creekyank/shop" target="_blank" rel="noopener" data-zp-chrome="pro_packs">Pro Packs ($5+)</a>
+      <a class="zp-fortune-pill zp-zanpath-link" href="https://www.zanpath.com/en/?utm_source=tools_zanpath&amp;utm_medium=nav" target="_blank" rel="noopener" data-zp-chrome="zp_nav_cta">🔮 Zanpath Bazi &amp; Fortune →</a>
+      <button type="button" id="zpDownloadBtn" class="zp-dl-btn" onclick="window.zpDownloadOfflineTool && window.zpDownloadOfflineTool()" data-zp-chrome="download_btn">⬇ Download Offline Tool (EN)</button>
+      <select id="zpLangSelect" class="zp-lang-select" aria-label="Select Language">
+        <option value="en">EN · English</option><option value="es">ES · Español</option><option value="pt">PT · Português</option><option value="fr">FR · Français</option><option value="de">DE · Deutsch</option><option value="it">IT · Italiano</option><option value="id">ID · Indonesia</option><option value="ja">JA · 日本語</option><option value="ko">KO · 한국어</option>
+      </select>
+    </div>
+  </div>
+</nav>
+<div id="zpToast" class="zp-toast no-print"></div>
+<!-- ZP_TOP_END -->
+
+<div class="wrap">
     <header>
       <div>
         <h1>Messy CSV Cleaner &amp; Data Audit Tool</h1>
@@ -312,5 +494,209 @@ ORD-1002,Bob Smith,bob.smith@acme.io,2026-05-02,89.90 USD,paid`;
       if (f) { const r = new FileReader(); r.onload = () => loadCsvText(r.result); r.readAsText(f); }
     });
   </script>
+<!-- ZP_BOTTOM_START -->
+<section class="zp-footer-wrap no-print" style="max-width:1080px;margin:20px auto 44px;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Noto Sans JP','Noto Sans KR',sans-serif;color:#0c2d48;">
+  <div style="background:rgba(255,255,255,0.88);border:1px solid #bae6fd;border-radius:16px;padding:20px;margin-bottom:14px;box-shadow:0 8px 24px rgba(2,132,199,0.06);">
+    <h2 style="margin:0 0 12px;font-size:16.5px;color:#0369a1;" data-zp-chrome="faq_title">Frequently Asked Questions</h2>
+    <details style="border:1px solid #cde4f5;border-radius:10px;padding:10px 14px;margin-bottom:8px;background:#f8fcff;">
+      <summary style="cursor:pointer;font-weight:700;color:#0c2d48;" data-zp-chrome="faq_q1">Is this tool really 100% offline and private?</summary>
+      <p style="margin:8px 0 0;color:#3d6480;font-size:13.5px;" data-zp-chrome="faq_a1">Yes. All calculations, conversions, and file processing run strictly inside your browser memory with zero server uploads and zero tracking.</p>
+    </details>
+    <details style="border:1px solid #cde4f5;border-radius:10px;padding:10px 14px;margin-bottom:8px;background:#f8fcff;">
+      <summary style="cursor:pointer;font-weight:700;color:#0c2d48;" data-zp-chrome="faq_q2">How does the offline download keep my chosen language?</summary>
+      <p style="margin:8px 0 0;color:#3d6480;font-size:13.5px;" data-zp-chrome="faq_a2">Click the Download Offline Tool button in the top bar. It packages a single self-contained HTML file locked to the exact language currently displayed on your screen.</p>
+    </details>
+    <details style="border:1px solid #cde4f5;border-radius:10px;padding:10px 14px;background:#f8fcff;">
+      <summary style="cursor:pointer;font-weight:700;color:#0c2d48;" data-zp-chrome="faq_q3">Can I switch between all 9 Zanpath languages offline?</summary>
+      <p style="margin:8px 0 0;color:#3d6480;font-size:13.5px;" data-zp-chrome="faq_a3">Yes. Both the web portal and every downloaded offline tool include the full 9-language selector (EN, ES, PT, FR, DE, IT, ID, JA, KO).</p>
+    </details>
+  </div>
+  <div style="background:linear-gradient(135deg,#e0f2fe 0%,#e1f3ee 58%,#dbeefe 100%);border:1px solid #7dd3fc;border-radius:16px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;box-shadow:0 8px 24px rgba(2,132,199,0.08);">
+    <div style="max-width:680px;">
+      <strong style="font-size:15.5px;color:#0f3d2e;" data-zp-chrome="zp_banner_title">Explore Zanpath.com — Authentic Bazi Astrology &amp; AI Chinese Metaphysics</strong>
+      <div style="font-size:13px;color:#356f5b;margin-top:4px;" data-zp-chrome="zp_banner_desc">Calculate your free Four Pillars of Destiny (Bazi), Five Elements balance, Ziwei Dou Shu, Chinese Naming &amp; Dream Meaning online.</div>
+    </div>
+    <a class="zp-zanpath-link" href="https://www.zanpath.com/en/?utm_source=tools_zanpath&amp;utm_medium=banner" target="_blank" rel="noopener" style="background:linear-gradient(135deg,#0f3d2e,#1a5542);color:#ecfdf5;padding:10px 18px;border-radius:10px;font-weight:800;text-decoration:none;font-size:13px;white-space:nowrap;" data-zp-chrome="zp_banner_btn">Try Zanpath.com Free →</a>
+  </div>
+  <div style="background:rgba(255,255,255,0.84);border:1px solid #bae6fd;border-radius:12px;padding:14px 16px;font-size:12.5px;color:#3d6480;line-height:1.9;">
+    <strong style="color:#0c2d48;" data-zp-chrome="related_title">All 22 Free Offline Tools on tools.zanpath.com:</strong> <a class="zp-portal-link" href="/invoice/" data-zp-tool-link="invoice" style="color:#0284c7;text-decoration:none;font-weight:600;">Invoice & Quote Studio</a> · <a class="zp-portal-link" href="/qr-generator/" data-zp-tool-link="qr-generator" style="color:#0284c7;text-decoration:none;font-weight:600;">QR Code Generator (SVG & PNG)</a> · <a class="zp-portal-link" href="/image-to-pdf/" data-zp-tool-link="image-to-pdf" style="color:#0284c7;text-decoration:none;font-weight:600;">Image to PDF Converter</a> · <a class="zp-portal-link" href="/image-compressor/" data-zp-tool-link="image-compressor" style="color:#0284c7;text-decoration:none;font-weight:600;">Bulk Image Compressor & WebP Converter</a> · <a class="zp-portal-link" href="/json-csv-sql/" data-zp-tool-link="json-csv-sql" style="color:#0284c7;text-decoration:none;font-weight:600;">JSON ↔ CSV ↔ SQL Studio</a> · <a class="zp-portal-link" href="/base64-studio/" data-zp-tool-link="base64-studio" style="color:#0284c7;text-decoration:none;font-weight:600;">Base64, Data-URI & File Encoder</a> · <a class="zp-portal-link" href="/yaml-json/" data-zp-tool-link="yaml-json" style="color:#0284c7;text-decoration:none;font-weight:600;">YAML ↔ JSON ↔ .ENV Converter</a> · <a class="zp-portal-link" href="/timestamp-timezone/" data-zp-tool-link="timestamp-timezone" style="color:#0284c7;text-decoration:none;font-weight:600;">Unix Timestamp & World Timezone Planner</a> · <a class="zp-portal-link" href="/dev-toolbox/" data-zp-tool-link="dev-toolbox" style="color:#0284c7;text-decoration:none;font-weight:600;">Developer Privacy Toolbox (JWT/Cron/Regex)</a> · <a class="zp-portal-link" href="/sql-xml-formatter/" data-zp-tool-link="sql-xml-formatter" style="color:#0284c7;text-decoration:none;font-weight:600;">SQL, XML & HTML Formatter / Minifier</a> · <a class="zp-portal-link" href="/diff-checker/" data-zp-tool-link="diff-checker" style="color:#0284c7;text-decoration:none;font-weight:600;">Text, Code & JSON Diff Checker</a> · <a class="zp-portal-link" href="/password-hash/" data-zp-tool-link="password-hash" style="color:#0284c7;text-decoration:none;font-weight:600;">Password & SHA-256 Hash Generator</a> · <a class="zp-portal-link" href="/css-studio/" data-zp-tool-link="css-studio" style="color:#0284c7;text-decoration:none;font-weight:600;">CSS Gradient, Shadow & Glass Studio</a> · <a class="zp-portal-link" href="/color-contrast/" data-zp-tool-link="color-contrast" style="color:#0284c7;text-decoration:none;font-weight:600;">Color Converter & WCAG Contrast Checker</a> · <a class="zp-portal-link" href="/markdown-pdf/" data-zp-tool-link="markdown-pdf" style="color:#0284c7;text-decoration:none;font-weight:600;">Markdown to PDF & Resume Studio</a> · <a class="zp-portal-link" href="/pomodoro-kanban/" data-zp-tool-link="pomodoro-kanban" style="color:#0284c7;text-decoration:none;font-weight:600;">Pomodoro Timer & Local Kanban Board</a> · <a class="zp-portal-link" href="/profit-roas/" data-zp-tool-link="profit-roas" style="color:#0284c7;text-decoration:none;font-weight:600;">E-commerce Profit & ROAS Calculator</a> · <a class="zp-portal-link" href="/freelance-rate/" data-zp-tool-link="freelance-rate" style="color:#0284c7;text-decoration:none;font-weight:600;">Freelancer Hourly Rate & Quote Calculator</a> · <a class="zp-portal-link" href="/time-tracker/" data-zp-tool-link="time-tracker" style="color:#0284c7;text-decoration:none;font-weight:600;">Freelancer Time Tracker & Billable Log</a> · <a class="zp-portal-link" href="/word-counter/" data-zp-tool-link="word-counter" style="color:#0284c7;text-decoration:none;font-weight:600;">Word Counter & Case Converter</a> · <a class="zp-portal-link" href="/utm-builder/" data-zp-tool-link="utm-builder" style="color:#0284c7;text-decoration:none;font-weight:600;">UTM Campaign Link Builder</a>
+  </div>
+</section>
+<script id="zp-i18n-runtime">
+(function(){
+  var ZP_SLUG = "csv-cleaner";
+  var ZP_LOCALES = ["en", "es", "pt", "fr", "de", "it", "id", "ja", "ko"];
+  var ZP_LOCKED_LANG = /*ZP_LANG_START*/""/*ZP_LANG_END*/;
+  var ZP_OFFLINE_STANDALONE = /*ZP_OFFLINE_START*/false/*ZP_OFFLINE_END*/;
+  var ZP_CHROME = {"en": {"brand_sub": "Offline Tools", "all_tools": "All 22 Tools", "pro_packs": "Pro Packs ($5+)", "download_btn": "⬇ Download Offline Tool (EN)", "download_done": "Downloaded standalone offline tool (EN) — opens in English offline!", "offline_badge": "100% Offline Standalone · Zero Uploads", "zp_nav_cta": "🔮 Zanpath Bazi & Fortune →", "zp_banner_title": "Explore Zanpath.com — Authentic Bazi Astrology & AI Chinese Metaphysics", "zp_banner_desc": "Calculate your free Four Pillars of Destiny (Bazi), Five Elements balance, Ziwei Dou Shu, Chinese Naming & Dream Meaning online.", "zp_banner_btn": "Try Zanpath.com Free →", "faq_title": "Frequently Asked Questions", "related_title": "All 22 Free Offline Tools on tools.zanpath.com:", "hero_badge": "22 Free Offline Web Tools · 9 Languages · Zero Server Uploads", "hero_title": "Privacy-First Offline Web Tools by Zanpath", "hero_sub": "Every tool runs 100% locally in your browser with zero file uploads and zero signup. Switch between 9 languages anytime, or download any tool as a single offline HTML file locked to your chosen language.", "search_ph": "Search 22 offline tools (QR, PDF, Invoice, CSV, JSON, YAML, Image, Pomodoro)...", "cat_all": "All (22)", "cat_biz": "Business & Finance", "cat_dev": "Developers & Data", "cat_media": "Images, QR & PDF", "cat_prod": "Productivity & SEO", "open_tool": "Open Tool →", "kofi_title": "Need Offline Batch Kits or Want to Support Free Tools?", "kofi_desc": "Early-bird standalone packs ($5+ Invoice Pro Pack, $7+ Python CSV/Excel Batch Cleaner) with instant Ko-fi delivery.", "kofi_btn": "Visit Ko-fi Shop ($5+) →", "footer_note": "Part of the Zanpath Ecosystem · 100% Client-Side Browser Tools · Open Source on GitHub", "faq_q1": "Is this tool really 100% offline and private?", "faq_a1": "Yes. All calculations, conversions, and file processing run strictly inside your browser memory with zero server uploads and zero tracking.", "faq_q2": "How does the offline download keep my chosen language?", "faq_a2": "Click the Download Offline Tool button in the top bar. It packages a single self-contained HTML file locked to the exact language currently displayed on your screen, ready to run offline with no internet.", "faq_q3": "Can I switch between all 9 Zanpath languages offline?", "faq_a3": "Yes. Both the web portal and every downloaded offline tool include the full 9-language selector (EN, ES, PT, FR, DE, IT, ID, JA, KO)."}, "es": {"brand_sub": "Herramientas Offline", "all_tools": "Las 22 Herramientas", "pro_packs": "Packs Pro ($5+)", "download_btn": "⬇ Descargar Herramienta Offline (ES)", "download_done": "¡Herramienta offline descargada (ES) — se abre directamente en español!", "offline_badge": "100% Offline Independiente · Sin Subidas", "zp_nav_cta": "🔮 Lectura Bazi en Zanpath →", "zp_banner_title": "Explora Zanpath.com — Calculadora Bazi y Metafísica China con IA", "zp_banner_desc": "Calcula gratis tus Cuatro Pilares del Destino (Bazi), balance de Cinco Elementos, Ziwei Dou Shu, Nombres Chinos y Significado de Sueños.", "zp_banner_btn": "Probar Zanpath.com Gratis →", "faq_title": "Preguntas Frecuentes", "related_title": "Las 22 herramientas offline gratuitas en tools.zanpath.com:", "hero_badge": "22 Herramientas Web Offline · 9 Idiomas · Sin Subidas al Servidor", "hero_title": "Herramientas Web Offline y Privadas de Zanpath", "hero_sub": "Cada herramienta funciona 100% en tu navegador sin subir archivos ni registrarte. Cambia entre 9 idiomas y descarga cualquier herramienta en un solo archivo HTML offline en tu idioma actual.", "search_ph": "Buscar entre 22 herramientas (QR, PDF, Factura, CSV, JSON, YAML, Imagen)...", "cat_all": "Todas (22)", "cat_biz": "Negocios y Finanzas", "cat_dev": "Desarrolladores y Datos", "cat_media": "Imagen, QR y PDF", "cat_prod": "Productividad y SEO", "open_tool": "Abrir →", "kofi_title": "¿Necesitas Packs Pro Offline o quieres apoyar el proyecto?", "kofi_desc": "Packs descargables desde $5 (Facturación Pro $5+, Limpiador CSV/Excel en Python $7+) con entrega inmediata en Ko-fi.", "kofi_btn": "Tienda Ko-fi ($5+) →", "footer_note": "Parte del ecosistema Zanpath · 100% en tu navegador · Código abierto en GitHub", "faq_q1": "¿Esta herramienta es realmente 100% offline y privada?", "faq_a1": "Sí. Todo el procesamiento ocurre localmente en tu navegador sin enviar archivos a ningún servidor ni usar rastreadores.", "faq_q2": "¿Cómo conserva la descarga offline el idioma seleccionado?", "faq_a2": "Pulsa el botón Descargar Herramienta Offline en la barra superior. Genera un archivo HTML independiente fijado exactamente al idioma que ves en pantalla.", "faq_q3": "¿Puedo cambiar entre los 9 idiomas de Zanpath sin conexión?", "faq_a3": "Sí. Tanto el portal web como cada archivo descargado incluyen los 9 idiomas (EN, ES, PT, FR, DE, IT, ID, JA, KO)."}, "pt": {"brand_sub": "Ferramentas Offline", "all_tools": "Todas as 22 Ferramentas", "pro_packs": "Pacotes Pro ($5+)", "download_btn": "⬇ Baixar Ferramenta Offline (PT)", "download_done": "Ferramenta offline baixada (PT) — abre diretamente em português!", "offline_badge": "100% Offline Independente · Sem Envios", "zp_nav_cta": "🔮 Leitura Bazi no Zanpath →", "zp_banner_title": "Explore Zanpath.com — Calculadora Bazi e Metafísica Chinesa com IA", "zp_banner_desc": "Calcule grátis seus Quatro Pilares do Destino (Bazi), equilíbrio dos Cinco Elementos, Ziwei Dou Shu, Nomes Chineses e Sonhos.", "zp_banner_btn": "Acessar Zanpath.com Grátis →", "faq_title": "Perguntas Frequentes", "related_title": "Todas as 22 ferramentas offline grátis em tools.zanpath.com:", "hero_badge": "22 Ferramentas Offline Grátis · 9 Idiomas · Zero Upload", "hero_title": "Ferramentas Web Offline e Privadas da Zanpath", "hero_sub": "Tudo roda 100% localmente no seu navegador sem enviar arquivos nem exigir cadastro. Alterne entre 9 idiomas e baixe qualquer ferramenta em HTML único no idioma escolhido.", "search_ph": "Pesquisar 22 ferramentas (QR, PDF, Fatura, CSV, JSON, YAML, Imagem)...", "cat_all": "Todas (22)", "cat_biz": "Negócios e Finanças", "cat_dev": "Desenvolvedores e Dados", "cat_media": "Imagens, QR e PDF", "cat_prod": "Produtividade e SEO", "open_tool": "Abrir →", "kofi_title": "Precisa de Pacotes Pro Offline ou quer apoiar as ferramentas?", "kofi_desc": "Pacotes independentes a partir de $5 (Fatura Pro $5+, Kit Python CSV/Excel $7+) com entrega instantânea no Ko-fi.", "kofi_btn": "Loja Ko-fi ($5+) →", "footer_note": "Parte do ecossistema Zanpath · 100% local no navegador · Código aberto no GitHub", "faq_q1": "Esta ferramenta é realmente 100% offline e privada?", "faq_a1": "Sim. Todos os cálculos e conversões acontecem na memória do seu navegador, sem uploads para servidores.", "faq_q2": "Como o download offline mantém o idioma atual da página?", "faq_a2": "Clique em Baixar Ferramenta Offline no topo. O arquivo HTML único gerado abre automaticamente no mesmo idioma selecionado na página.", "faq_q3": "Posso alternar entre os 9 idiomas da Zanpath mesmo sem internet?", "faq_a3": "Sim. O seletor completo de 9 idiomas (EN, ES, PT, FR, DE, IT, ID, JA, KO) continua funcionando offline."}, "fr": {"brand_sub": "Outils Hors-Ligne", "all_tools": "Les 22 Outils", "pro_packs": "Packs Pro ($5+)", "download_btn": "⬇ Télécharger l'outil hors-ligne (FR)", "download_done": "Outil hors-ligne téléchargé (FR) — s'ouvre directement en français !", "offline_badge": "100% Hors-Ligne Autonome · Zéro Envoi", "zp_nav_cta": "🔮 Lecture Bazi sur Zanpath →", "zp_banner_title": "Découvrez Zanpath.com — Astrologie Bazi & Métaphysique Chinoise IA", "zp_banner_desc": "Calculez gratuitement vos Quatre Piliers du Destin (Bazi), l'équilibre des Cinq Éléments, Ziwei Dou Shu, Prénoms Chinois et Rêves.", "zp_banner_btn": "Essayer Zanpath.com Gratuitement →", "faq_title": "Questions Fréquentes", "related_title": "Les 22 outils hors-ligne gratuits sur tools.zanpath.com :", "hero_badge": "22 Outils Web Hors-Ligne · 9 Langues · Zéro Envoi Serveur", "hero_title": "Outils Web Hors-Ligne & Privés par Zanpath", "hero_sub": "Chaque outil fonctionne 100% dans votre navigateur sans envoi de fichier ni inscription. Choisissez parmi 9 langues et téléchargez n'importe quel outil en fichier HTML autonome dans votre langue.", "search_ph": "Rechercher parmi 22 outils (QR, PDF, Facture, CSV, JSON, YAML, Image)...", "cat_all": "Tous (22)", "cat_biz": "Business & Finance", "cat_dev": "Développeurs & Données", "cat_media": "Images, QR & PDF", "cat_prod": "Productivité & SEO", "open_tool": "Ouvrir →", "kofi_title": "Besoin de Packs Pro Hors-Ligne ou envie de nous soutenir ?", "kofi_desc": "Packs autonomes dès $5 (Pack Facture Pro $5+, Kit Python CSV/Excel $7+) avec livraison instantanée sur Ko-fi.", "kofi_btn": "Boutique Ko-fi ($5+) →", "footer_note": "Écosystème Zanpath · 100% local dans le navigateur · Open source sur GitHub", "faq_q1": "Cet outil est-il vraiment 100% hors-ligne et confidentiel ?", "faq_a1": "Oui. Tout s'exécute localement dans votre navigateur sans aucun transfert de données vers un serveur.", "faq_q2": "Comment l'outil téléchargé conserve-t-il la langue de la page ?", "faq_a2": "Cliquez sur Télécharger l'outil hors-ligne en haut : le fichier HTML autonome généré s'ouvre directement dans la langue actuellement affichée.", "faq_q3": "Puis-je changer entre les 9 langues Zanpath hors connexion ?", "faq_a3": "Oui, le sélecteur des 9 langues (EN, ES, PT, FR, DE, IT, ID, JA, KO) est intégré dans chaque fichier téléchargé."}, "de": {"brand_sub": "Offline-Tools", "all_tools": "Alle 22 Tools", "pro_packs": "Pro-Pakete ($5+)", "download_btn": "⬇ Offline-Tool herunterladen (DE)", "download_done": "Offline-Tool heruntergeladen (DE) — startet lokal direkt auf Deutsch!", "offline_badge": "100% Offline Eigenständig · Kein Upload", "zp_nav_cta": "🔮 Bazi-Lesung bei Zanpath →", "zp_banner_title": "Entdecke Zanpath.com — Authentische Bazi-Astrologie & Chinesische Metaphysik", "zp_banner_desc": "Berechne kostenlos deine Vier Säulen des Schicksals (Bazi), Fünf-Elemente-Balance, Ziwei Dou Shu, Chinesische Namen & Traumdeutung.", "zp_banner_btn": "Zanpath.com Kostenlos testen →", "faq_title": "Häufig gestellte Fragen", "related_title": "Alle 22 kostenlosen Offline-Tools auf tools.zanpath.com:", "hero_badge": "22 Kostenlose Offline-Webtools · 9 Sprachen · Kein Server-Upload", "hero_title": "Datenschutzfreundliche Offline-Tools von Zanpath", "hero_sub": "Jedes Tool läuft 100% lokal im Browser ohne Datei-Uploads oder Anmeldung. Wähle aus 9 Sprachen und lade jedes Tool als einzelne Offline-HTML-Datei in deiner aktuellen Sprache herunter.", "search_ph": "22 Offline-Tools durchsuchen (QR, PDF, Rechnung, CSV, JSON, YAML, Bild)...", "cat_all": "Alle (22)", "cat_biz": "Business & Finanzen", "cat_dev": "Entwickler & Daten", "cat_media": "Bilder, QR & PDF", "cat_prod": "Produktivität & SEO", "open_tool": "Öffnen →", "kofi_title": "Offline-Pro-Pakete benötigt oder Projekt unterstützen?", "kofi_desc": "Frühbucher-Pakete ab $5 (Rechnungs-Pro-Paket $5+, Python CSV/Excel Batch-Kit $7+) mit Sofort-Download auf Ko-fi.", "kofi_btn": "Ko-fi Shop ($5+) →", "footer_note": "Teil des Zanpath-Ökosystems · 100% lokal im Browser · Open Source auf GitHub", "faq_q1": "Läuft dieses Tool wirklich 100% offline und privat?", "faq_a1": "Ja. Alle Berechnungen und Dateiverarbeitungen erfolgen lokal im Browser ohne Server-Upload oder Tracking.", "faq_q2": "Wie behält das heruntergeladene Tool meine gewählte Sprache bei?", "faq_a2": "Klicke oben auf Offline-Tool herunterladen. Die eigenständige HTML-Datei wird exakt auf die aktuell angezeigte Sprache voreingestellt.", "faq_q3": "Kann ich auch offline zwischen allen 9 Zanpath-Sprachen wechseln?", "faq_a3": "Ja, alle 9 Sprachen (EN, ES, PT, FR, DE, IT, ID, JA, KO) sind fest in der heruntergeladenen Datei enthalten."}, "it": {"brand_sub": "Strumenti Offline", "all_tools": "Tutti i 22 Strumenti", "pro_packs": "Pacchetti Pro ($5+)", "download_btn": "⬇ Scarica Strumento Offline (IT)", "download_done": "Strumento offline scaricato (IT) — si apre direttamente in italiano!", "offline_badge": "100% Offline Autonomo · Zero Upload", "zp_nav_cta": "🔮 Lettura Bazi su Zanpath →", "zp_banner_title": "Scopri Zanpath.com — Astrologia Bazi e Metafisica Cinese con IA", "zp_banner_desc": "Calcola gratis i tuoi Quattro Pilastri del Destino (Bazi), equilibrio dei Cinque Elementi, Ziwei Dou Shu, Nomi Cinesi e Sogni.", "zp_banner_btn": "Prova Zanpath.com Gratis →", "faq_title": "Domande Frequenti", "related_title": "Tutti i 22 strumenti offline gratuiti su tools.zanpath.com:", "hero_badge": "22 Strumenti Web Offline · 9 Lingue · Zero Caricamenti", "hero_title": "Strumenti Web Offline e Privati di Zanpath", "hero_sub": "Ogni strumento funziona al 100% localmente nel browser senza upload né registrazione. Scegli tra 9 lingue e scarica qualsiasi strumento in un unico file HTML offline nella lingua selezionata.", "search_ph": "Cerca tra 22 strumenti (QR, PDF, Fattura, CSV, JSON, YAML, Immagini)...", "cat_all": "Tutti (22)", "cat_biz": "Business e Finanza", "cat_dev": "Sviluppatori e Dati", "cat_media": "Immagini, QR e PDF", "cat_prod": "Produttività e SEO", "open_tool": "Apri →", "kofi_title": "Cerchi Pacchetti Pro Offline o vuoi supportarci?", "kofi_desc": "Pacchetti autonomi da $5 (Pack Fatture Pro $5+, Kit Python CSV/Excel $7+) con consegna immediata su Ko-fi.", "kofi_btn": "Negozio Ko-fi ($5+) →", "footer_note": "Parte dell'ecosistema Zanpath · 100% locale nel browser · Open Source su GitHub", "faq_q1": "Questo strumento è davvero 100% offline e privato?", "faq_a1": "Sì. Ogni elaborazione avviene localmente nella memoria del browser senza inviare alcun dato a server esterni.", "faq_q2": "Come fa lo strumento scaricato a mantenere la lingua della pagina?", "faq_a2": "Fai clic su Scarica Strumento Offline nella barra in alto: il file HTML autonomo si aprirà esattamente nella lingua mostrata sullo schermo.", "faq_q3": "Posso cambiare tra tutte le 9 lingue di Zanpath anche offline?", "faq_a3": "Sì, il selettore completo delle 9 lingue (EN, ES, PT, FR, DE, IT, ID, JA, KO) funziona anche senza connessione."}, "id": {"brand_sub": "Alat Offline", "all_tools": "Semua 22 Alat", "pro_packs": "Paket Pro ($5+)", "download_btn": "⬇ Unduh Alat Offline (ID)", "download_done": "Alat offline berhasil diunduh (ID) — langsung terbuka dalam Bahasa Indonesia!", "offline_badge": "100% Offline Mandiri · Tanpa Unggah", "zp_nav_cta": "🔮 Ramalan Bazi di Zanpath →", "zp_banner_title": "Jelajahi Zanpath.com — Kalkulator Bazi & Metafisika Tiongkok AI", "zp_banner_desc": "Hitung gratis Empat Pilar Takdir (Bazi), keseimbangan Lima Elemen, Ziwei Dou Shu, Nama Tionghoa & Arti Mimpi secara online.", "zp_banner_btn": "Coba Zanpath.com Gratis →", "faq_title": "Pertanyaan yang Sering Diajukan", "related_title": "Semua 22 alat offline gratis di tools.zanpath.com:", "hero_badge": "22 Alat Web Offline Gratis · 9 Bahasa · Tanpa Unggah Server", "hero_title": "Alat Web Offline & Privat oleh Zanpath", "hero_sub": "Setiap alat berjalan 100% lokal di browser tanpa unggah file dan tanpa daftar. Ganti ke 9 bahasa kapan saja, atau unduh alat sebagai satu file HTML offline dalam bahasa pilihan Anda.", "search_ph": "Cari 22 alat offline (QR, PDF, Faktur, CSV, JSON, YAML, Gambar)...", "cat_all": "Semua (22)", "cat_biz": "Bisnis & Keuangan", "cat_dev": "Developer & Data", "cat_media": "Gambar, QR & PDF", "cat_prod": "Produktivitas & SEO", "open_tool": "Buka →", "kofi_title": "Butuh Paket Pro Offline atau Ingin Mendukung Kami?", "kofi_desc": "Paket mandiri mulai $5 (Paket Faktur Pro $5+, Kit Python CSV/Excel $7+) dengan pengiriman otomatis di Ko-fi.", "kofi_btn": "Toko Ko-fi ($5+) →", "footer_note": "Bagian dari ekosistem Zanpath · 100% lokal di browser · Sumber terbuka di GitHub", "faq_q1": "Apakah alat ini benar-benar 100% offline dan aman?", "faq_a1": "Ya. Semua pemrosesan berjalan langsung di browser Anda tanpa mengirim file ke server mana pun.", "faq_q2": "Bagaimana unduhan offline menyimpan bahasa yang sedang dipilih?", "faq_a2": "Klik tombol Unduh Alat Offline di bilah atas. File HTML tunggal yang diunduh akan otomatis terbuka dalam bahasa yang sedang aktif di halaman.", "faq_q3": "Bisakah saya mengganti 9 bahasa Zanpath saat offline?", "faq_a3": "Ya. Pemilih 9 bahasa lengkap (EN, ES, PT, FR, DE, IT, ID, JA, KO) tersedia di dalam file offline."}, "ja": {"brand_sub": "オフラインツール", "all_tools": "全22ツール", "pro_packs": "Proパック ($5+)", "download_btn": "⬇ オフライン版をダウンロード (JA)", "download_done": "オフライン版ツールを保存しました (JA) — オフラインでも日本語で開きます！", "offline_badge": "100% オフライン完結・サーバー送信ゼロ", "zp_nav_cta": "🔮 Zanpath 四柱推命・無料鑑定 →", "zp_banner_title": "Zanpath.com — 本格四柱推命・紫微斗数・AI東洋占術", "zp_banner_desc": "生年月日から四柱推命の精密命式・五行バランス・紫微斗数・姓名判断・夢占いを無料でオンライン鑑定できます。", "zp_banner_btn": "Zanpath.com で無料鑑定 →", "faq_title": "よくある質問 (FAQ)", "related_title": "tools.zanpath.com の無料オフラインツール全22種：", "hero_badge": "22種の無料オフラインWebツール・9言語対応・完全ローカル処理", "hero_title": "Zanpath プライバシー重視オフラインWebツール集", "hero_sub": "すべてのツールがブラウザ内で100%完結し、ファイル送信や会員登録は一切不要です。9言語を自由に切り替えでき、表示中の言語そのままのオフラインHTMLツールとしてダウンロードできます。", "search_ph": "22個のツールを検索 (QR, PDF, 請求書, CSV, JSON, YAML, 画像圧縮)...", "cat_all": "すべて (22)", "cat_biz": "ビジネス・会計", "cat_dev": "開発者・データ変換", "cat_media": "画像・QR・PDF", "cat_prod": "生産性・SEO", "open_tool": "ツールを開く →", "kofi_title": "一括処理Proパックや開発支援はこちら", "kofi_desc": "早期特別価格 $5〜（請求書Proパック $5+、Python CSV/Excel一括整形キット $7+）をKo-fiで即時ダウンロード。", "kofi_btn": "Ko-fi ショップ ($5+) →", "footer_note": "Zanpath エコシステム · 100% ブラウザローカル動作 · GitHub オープンソース公開", "faq_q1": "本当に100%オフラインで安全ですか？", "faq_a1": "はい。すべての処理はブラウザ内のメモリで完結し、ファイルや入力内容が外部サーバーへ送信されることはありません。", "faq_q2": "ダウンロードしたツールはどのように現在の言語を保持しますか？", "faq_a2": "上部の「オフライン版をダウンロード」を押すと、現在ページで選択中の言語が初期設定された単一HTMLファイルが生成され、ネット接続なしでもそのまま日本語で起動します。", "faq_q3": "オフラインファイル内でも9言語を切り替えられますか？", "faq_a3": "はい。9言語すべて（EN, ES, PT, FR, DE, IT, ID, JA, KO）がファイルに内蔵されています。"}, "ko": {"brand_sub": "오프라인 도구", "all_tools": "전체 22개 도구", "pro_packs": "Pro 팩 ($5+)", "download_btn": "⬇ 오프라인 도구 다운로드 (KO)", "download_done": "오프라인 도구 다운로드 완료 (KO) — 오프라인에서도 바로 한국어로 열립니다!", "offline_badge": "100% 오프라인 단독 실행 · 서버 전송 없음", "zp_nav_cta": "🔮 Zanpath 사주명리 무료 풀이 →", "zp_banner_title": "Zanpath.com — 정통 사주팔자 만세력 & AI 동양 명리학", "zp_banner_desc": "무료 사주 만세력, 오행 밸런스, 자미두수 12궁, 작명·성명학, 해몽 풀이를 Zanpath에서 바로 확인해 보세요.", "zp_banner_btn": "Zanpath.com 무료 보기 →", "faq_title": "자주 묻는 질문 (FAQ)", "related_title": "tools.zanpath.com 무료 오프라인 도구 22종:", "hero_badge": "무료 오프라인 웹 도구 22종 · 9개 언어 지원 · 서버 업로드 0%", "hero_title": "Zanpath 개인정보 보호 오프라인 웹 도구 모음", "hero_sub": "모든 도구는 파일 업로드나 회원가입 없이 브라우저에서 100% 로컬로 실행됩니다. 9개 언어를 자유롭게 전환하고, 현재 화면 언어 그대로 오프라인 HTML 파일로 다운로드하세요.", "search_ph": "22개 도구 검색 (QR, PDF, 인보이스, CSV, JSON, YAML, 이미지)...", "cat_all": "전체 (22)", "cat_biz": "비즈니스 · 재무", "cat_dev": "개발자 · 데이터", "cat_media": "이미지 · QR · PDF", "cat_prod": "생산성 · SEO", "open_tool": "도구 열기 →", "kofi_title": "오프라인 Pro 패키지가 필요하거나 프로젝트를 후원하고 싶다면?", "kofi_desc": "얼리버드 패키지 $5+ (인보이스 Pro 팩 $5+, Python CSV/Excel 일괄 정리 키트 $7+) Ko-fi 즉시 자동 발송.", "kofi_btn": "Ko-fi 스토어 ($5+) →", "footer_note": "Zanpath 생태계 · 100% 브라우저 로컬 실행 · GitHub 오픈소스 공개", "faq_q1": "정말로 100% 오프라인이며 안전한가요?", "faq_a1": "네. 모든 계산과 변환은 브라우저 메모리에서만 처리되며 어떠한 파일도 외부 서버로 전송되지 않습니다.", "faq_q2": "다운로드한 도구가 현재 선택된 언어를 어떻게 유지하나요?", "faq_a2": "상단의 '오프라인 도구 다운로드' 버튼을 누르면 현재 웹페이지에 표시된 언어가 고정된 단일 HTML 파일이 저장되어 인터넷 없이도 한국어로 바로 열립니다.", "faq_q3": "오프라인 파일 안에서도 9개 언어를 전환할 수 있나요?", "faq_a3": "네. 다운로드된 파일에도 9개 언어 전환기(EN, ES, PT, FR, DE, IT, ID, JA, KO)가 모두 내장되어 있습니다."}};
+  var ZP_TOOL_META = {"en": {"name": "Messy CSV & Excel Cleaner", "desc": "Drag & drop chaotic CSV spreadsheets locally to deduplicate rows, normalize dates & currencies, and download clean CSVs with zero upload."}, "es": {"name": "Limpiador de CSV y Excel", "desc": "Arrastra archivos CSV localmente para eliminar duplicados, normalizar fechas y divisas, y descargar CSV limpios sin subir datos."}, "pt": {"name": "Limpador de CSV e Excel", "desc": "Arraste planilhas CSV localmente para remover duplicados, padronizar datas e moedas e baixar CSVs limpos sem upload."}, "fr": {"name": "Nettoyeur CSV & Excel", "desc": "Déposez vos fichiers CSV localement pour supprimer doublons, normaliser dates et devises, et télécharger un CSV propre sans envoi."}, "de": {"name": "CSV- & Excel-Bereiniger", "desc": "Ziehe CSV-Tabellen lokal hinein, entferne Duplikate, normiere Daten & Währungen und lade saubere CSVs ohne Upload herunter."}, "it": {"name": "Pulitore CSV ed Excel", "desc": "Trascina file CSV in locale per rimuovere duplicati, normalizzare date e valute e scaricare CSV puliti senza upload."}, "id": {"name": "Pembersih CSV & Excel", "desc": "Seret file CSV secara lokal untuk menghapus duplikat, menyeragamkan tanggal & mata uang, dan mengunduh CSV bersih tanpa unggah."}, "ja": {"name": "CSV・Excel データ整形＆重複削除", "desc": "CSVをドラッグ＆ドロップするだけで重複行削除・日付や通貨の統一・メール検証をブラウザ内で完全ローカル実行。"}, "ko": {"name": "CSV & 엑셀 데이터 정리기", "desc": "CSV 파일을 끌어다 놓으면 중복 제거, 날짜·통화 표준화, 이메일 검증을 서버 업로드 없이 브라우저에서 즉시 정리합니다."}};
+  var ZP_UI = {"Download": {"es": "Descargar", "pt": "Baixar", "fr": "Télécharger", "de": "Herunterladen", "it": "Scarica", "id": "Unduh", "ja": "ダウンロード", "ko": "다운로드"}, "Remove": {"es": "Eliminar", "pt": "Remover", "fr": "Supprimer", "de": "Entfernen", "it": "Rimuovi", "id": "Hapus", "ja": "削除", "ko": "삭제"}, "Output": {"es": "Resultado", "pt": "Saída", "fr": "Résultat", "de": "Ausgabe", "it": "Output", "id": "Hasil", "ja": "出力", "ko": "출력"}, "Currency": {"es": "Divisa", "pt": "Moeda", "fr": "Devise", "de": "Währung", "it": "Valuta", "id": "Mata Uang", "ja": "通貨", "ko": "통화"}, "Messy CSV Cleaner & Data Audit Tool": {"es": "Limpiador de CSV y Auditoría de Datos", "pt": "Limpador de CSV e Auditoria", "fr": "Nettoyeur CSV & Audit de Données", "de": "CSV-Bereiniger & Daten-Audit", "it": "Pulitore CSV e Audit Dati", "id": "Pembersih CSV & Audit Data", "ja": "CSVデータ整形＆監査ツール", "ko": "CSV 정리 & 데이터 감사 도구"}, "Drop a messy .CSV file here, or click to select": {"es": "Arrastra un archivo .CSV aquí o haz clic para seleccionar", "pt": "Arraste um arquivo .CSV aqui ou clique para selecionar", "fr": "Déposez un fichier .CSV ici ou cliquez pour choisir", "de": ".CSV-Datei hier ablegen oder zum Auswählen klicken", "it": "Trascina un file .CSV qui o clicca per selezionare", "id": "Seret file .CSV ke sini atau klik untuk memilih", "ja": "CSVファイルをここにドロップ、またはクリックして選択", "ko": ".CSV 파일을 여기에 끌어다 놓거나 클릭하여 선택"}, "Load Messy Sample CSV": {"es": "Cargar CSV de ejemplo", "pt": "Carregar CSV exemplo", "fr": "Charger exemple CSV", "de": "Beispiel-CSV laden", "it": "Carica CSV esempio", "id": "Muat Contoh CSV", "ja": "サンプルCSVを読込", "ko": "샘플 CSV 불러오기"}, "Download cleaned.csv": {"es": "Descargar cleaned.csv", "pt": "Baixar cleaned.csv", "fr": "Télécharger cleaned.csv", "de": "cleaned.csv laden", "it": "Scarica cleaned.csv", "id": "Unduh cleaned.csv", "ja": "cleaned.csv保存", "ko": "cleaned.csv 다운로드"}, "Download duplicates.csv": {"es": "Descargar duplicates.csv", "pt": "Baixar duplicates.csv", "fr": "Télécharger duplicates.csv", "de": "duplicates.csv laden", "it": "Scarica duplicates.csv", "id": "Unduh duplicates.csv", "ja": "duplicates.csv保存", "ko": "duplicates.csv 다운로드"}, "Raw Rows": {"es": "Filas brutas", "pt": "Linhas brutas", "fr": "Lignes brutes", "de": "Rohzeilen", "it": "Righe grezze", "id": "Baris Awal", "ja": "元データ行数", "ko": "원본 행"}, "Clean Rows Output": {"es": "Filas limpias", "pt": "Linhas limpas", "fr": "Lignes propres", "de": "Bereinigte Zeilen", "it": "Righe pulite", "id": "Baris Bersih", "ja": "整形後の行数", "ko": "정리된 행"}, "Duplicates Removed": {"es": "Duplicados eliminados", "pt": "Duplicados removidos", "fr": "Doublons supprimés", "de": "Duplikate entfernt", "it": "Duplicati rimossi", "id": "Duplikat Dihapus", "ja": "重複削除数", "ko": "제거된 중복"}, "Dates Standardized": {"es": "Fechas normalizadas", "pt": "Datas padronizadas", "fr": "Dates normalisées", "de": "Daten normiert", "it": "Date normalizzate", "id": "Tanggal Diseragamkan", "ja": "日付統一数", "ko": "표준화된 날짜"}, "Currencies Cleaned": {"es": "Divisas limpiadas", "pt": "Moedas limpas", "fr": "Devises nettoyées", "de": "Währungen bereinigt", "it": "Valute pulite", "id": "Mata Uang Dibersihkan", "ja": "通貨整形数", "ko": "정리된 통화"}, "Invalid Emails": {"es": "Correos inválidos", "pt": "E-mails inválidos", "fr": "E-mails invalides", "de": "Ungültige E-Mails", "it": "Email non valide", "id": "Email Tidak Valid", "ja": "不正メール数", "ko": "잘못된 이메일"}, "Date": {"es": "Fecha", "pt": "Data", "fr": "Date", "de": "Datum", "it": "Data", "id": "Tanggal", "ja": "日付", "ko": "날짜"}};
+  var ZP_NAMES = {"invoice": {"en": "Invoice & Quote Studio", "es": "Estudio de Facturas y Presupuestos", "pt": "Estúdio de Faturas e Orçamentos", "fr": "Studio Factures & Devis", "de": "Rechnungs- & Angebots-Studio", "it": "Studio Fatture e Preventivi", "id": "Studio Faktur & Penawaran", "ja": "請求書・見積書スタジオ", "ko": "인보이스 & 견적서 스튜디오"}, "csv-cleaner": {"en": "Messy CSV & Excel Cleaner", "es": "Limpiador de CSV y Excel", "pt": "Limpador de CSV e Excel", "fr": "Nettoyeur CSV & Excel", "de": "CSV- & Excel-Bereiniger", "it": "Pulitore CSV ed Excel", "id": "Pembersih CSV & Excel", "ja": "CSV・Excel データ整形＆重複削除", "ko": "CSV & 엑셀 데이터 정리기"}, "qr-generator": {"en": "QR Code Generator (SVG & PNG)", "es": "Generador de Códigos QR (SVG y PNG)", "pt": "Gerador de QR Code (SVG e PNG)", "fr": "Générateur de QR Code (SVG & PNG)", "de": "QR-Code-Generator (SVG & PNG)", "it": "Generatore di QR Code (SVG e PNG)", "id": "Generator Kode QR (SVG & PNG)", "ja": "オフライン QRコード作成 (SVG/PNG)", "ko": "오프라인 QR 코드 생성기 (SVG/PNG)"}, "image-to-pdf": {"en": "Image to PDF Converter", "es": "Convertidor de Imágenes a PDF", "pt": "Conversor de Imagem para PDF", "fr": "Convertisseur Image vers PDF", "de": "Bild-zu-PDF-Konverter", "it": "Convertitore da Immagini a PDF", "id": "Konverter Gambar ke PDF", "ja": "画像→PDF変換（複数枚結合）", "ko": "이미지 → PDF 변환기 (다중 페이지)"}, "image-compressor": {"en": "Bulk Image Compressor & WebP Converter", "es": "Compresor de Imágenes y WebP", "pt": "Compressor de Imagens e WebP", "fr": "Compresseur d'Images & Convertisseur WebP", "de": "Bilder-Komprimierer & WebP-Konverter", "it": "Compressore Immagini e WebP", "id": "Kompresor Gambar Massal & WebP", "ja": "オフライン画像一括圧縮＆WebP変換", "ko": "오프라인 이미지 일괄 압축 & WebP 변환기"}, "json-csv-sql": {"en": "JSON ↔ CSV ↔ SQL Studio", "es": "Estudio JSON ↔ CSV ↔ SQL", "pt": "Estúdio JSON ↔ CSV ↔ SQL", "fr": "Studio JSON ↔ CSV ↔ SQL", "de": "JSON ↔ CSV ↔ SQL Studio", "it": "Studio JSON ↔ CSV ↔ SQL", "id": "Studio JSON ↔ CSV ↔ SQL", "ja": "JSON ↔ CSV ↔ SQL 変換スタジオ", "ko": "JSON ↔ CSV ↔ SQL 변환 스튜디오"}, "base64-studio": {"en": "Base64, Data-URI & File Encoder", "es": "Codificador Base64, Data-URI y Archivos", "pt": "Codificador Base64, Data-URI e Arquivos", "fr": "Encodeur Base64, Data-URI & Fichiers", "de": "Base64-, Data-URI- & Datei-Encoder", "it": "Codificatore Base64, Data-URI e File", "id": "Encoder Base64, Data-URI & File", "ja": "Base64・Data-URI・ファイル変換", "ko": "Base64 · Data-URI · 파일 인코더"}, "yaml-json": {"en": "YAML ↔ JSON ↔ .ENV Converter", "es": "Convertidor YAML ↔ JSON ↔ .ENV", "pt": "Conversor YAML ↔ JSON ↔ .ENV", "fr": "Convertisseur YAML ↔ JSON ↔ .ENV", "de": "YAML ↔ JSON ↔ .ENV Konverter", "it": "Convertitore YAML ↔ JSON ↔ .ENV", "id": "Konverter YAML ↔ JSON ↔ .ENV", "ja": "YAML ↔ JSON ↔ .ENV 設定変換", "ko": "YAML ↔ JSON ↔ .ENV 변환기"}, "timestamp-timezone": {"en": "Unix Timestamp & World Timezone Planner", "es": "Unix Timestamp y Zonas Horarias", "pt": "Unix Timestamp e Fusos Horários", "fr": "Timestamp Unix & Fuseaux Horaires", "de": "Unix-Timestamp & Weltzeitzonen-Planer", "it": "Unix Timestamp e Fusi Orari Mondiali", "id": "Unix Timestamp & Perencana Zona Waktu", "ja": "Unixタイムスタンプ＆世界時差プランナー", "ko": "Unix 타임스탬프 & 세계 시간대 플래너"}, "dev-toolbox": {"en": "Developer Privacy Toolbox (JWT/Cron/Regex)", "es": "Caja de Herramientas Dev (JWT/Cron/Regex)", "pt": "Caixa de Ferramentas Dev (JWT/Cron/Regex)", "fr": "Boîte à Outils Dev (JWT/Cron/Regex)", "de": "Entwickler-Toolbox (JWT/Cron/Regex)", "it": "Toolbox Sviluppatori (JWT/Cron/Regex)", "id": "Toolbox Privasi Developer (JWT/Cron/Regex)", "ja": "開発者プライバシーツール箱 (JWT/Cron/Regex)", "ko": "개발자 프라이버시 툴박스 (JWT/Cron/Regex)"}, "sql-xml-formatter": {"en": "SQL, XML & HTML Formatter / Minifier", "es": "Formateador de SQL, XML y HTML", "pt": "Formatador de SQL, XML e HTML", "fr": "Formateur SQL, XML & HTML", "de": "SQL-, XML- & HTML-Formatierer", "it": "Formattatore SQL, XML e HTML", "id": "Pemformat & Minifier SQL, XML, HTML", "ja": "SQL・XML・HTML オフライン整形＆圧縮", "ko": "오프라인 SQL · XML · HTML 포맷터"}, "diff-checker": {"en": "Text, Code & JSON Diff Checker", "es": "Comparador de Texto, Código y JSON", "pt": "Comparador de Texto, Código e JSON", "fr": "Comparateur de Texte, Code & JSON", "de": "Text-, Code- & JSON-Diff-Prüfer", "it": "Confronto Testo, Codice e JSON (Diff)", "id": "Pembanding Teks, Kode & JSON (Diff)", "ja": "オフラインテキスト・コード差分比較 (Diff)", "ko": "오프라인 텍스트 · 코드 · JSON Diff 비교기"}, "password-hash": {"en": "Password & SHA-256 Hash Generator", "es": "Generador de Contraseñas y Hash SHA-256", "pt": "Gerador de Senhas e Hash SHA-256", "fr": "Générateur de Mots de Passe & SHA-256", "de": "Passwort- & SHA-256-Hash-Generator", "it": "Generatore Password e Hash SHA-256", "id": "Generator Kata Sandi & Hash SHA-256", "ja": "暗号学的パスワード＆SHA-256ハッシュ生成", "ko": "암호화 비밀번호 & SHA-256 해시 생성기"}, "css-studio": {"en": "CSS Gradient, Shadow & Glass Studio", "es": "Estudio CSS de Degradados y Glassmorphism", "pt": "Estúdio CSS de Gradientes e Glassmorphism", "fr": "Studio CSS Dégradés, Ombres & Verre", "de": "CSS-Verlauf-, Schatten- & Glass-Studio", "it": "Studio CSS Gradienti, Ombre e Glass", "id": "Studio CSS Gradien, Bayangan & Glass", "ja": "CSSグラデーション・影・グラスモーフィズム", "ko": "CSS 그라데이션 · 그림자 · 글래스모피즘"}, "color-contrast": {"en": "Color Converter & WCAG Contrast Checker", "es": "Conversor de Color y Contraste WCAG", "pt": "Conversor de Cores e Contraste WCAG", "fr": "Convertisseur Couleur & Contraste WCAG", "de": "Farbkonverter & WCAG-Kontrastprüfer", "it": "Convertitore Colori e Contrasto WCAG", "id": "Konverter Warna & Cek Kontras WCAG", "ja": "カラー変換＆WCAGコントラスト比チェッカー", "ko": "색상 변환기 & WCAG 대비율 검사기"}, "markdown-pdf": {"en": "Markdown to PDF & Resume Studio", "es": "Editor Markdown a PDF y Currículum", "pt": "Estúdio Markdown para PDF e Currículo", "fr": "Studio Markdown vers PDF & CV", "de": "Markdown-zu-PDF & Lebenslauf-Studio", "it": "Studio Markdown a PDF e Curriculum", "id": "Studio Markdown ke PDF & CV", "ja": "Markdown → PDF・履歴書作成スタジオ", "ko": "Markdown → PDF & 이력서 스튜디오"}, "pomodoro-kanban": {"en": "Pomodoro Timer & Local Kanban Board", "es": "Temporizador Pomodoro y Tablero Kanban", "pt": "Timer Pomodoro e Quadro Kanban Local", "fr": "Minuteur Pomodoro & Tableau Kanban Local", "de": "Pomodoro-Timer & Lokales Kanban-Board", "it": "Timer Pomodoro e Lavagna Kanban Locale", "id": "Timer Pomodoro & Papan Kanban Lokal", "ja": "ポモドーロタイマー＆ローカルカンバン", "ko": "뽀모도로 타이머 & 로컬 칸반 보드"}, "profit-roas": {"en": "E-commerce Profit & ROAS Calculator", "es": "Calculadora de Beneficio y ROAS", "pt": "Calculadora de Lucro e ROAS", "fr": "Calculateur Marge & ROAS E-commerce", "de": "E-Commerce Gewinn- & ROAS-Rechner", "it": "Calcolatore Profitto e ROAS E-commerce", "id": "Kalkulator Profit & ROAS E-commerce", "ja": "EC利益率・損益分岐ROAS計算機", "ko": "이커머스 마진 & 손익분기 ROAS 계산기"}, "freelance-rate": {"en": "Freelancer Hourly Rate & Quote Calculator", "es": "Calculadora de Tarifa Freelance", "pt": "Calculadora de Valor Hora Freelancer", "fr": "Calculateur TJM & Tarif Freelance", "de": "Freelancer-Stundensatz-Rechner", "it": "Calcolatore Tariffa Oraria Freelance", "id": "Kalkulator Tarif Per Jam Freelancer", "ja": "フリーランス時給・単価＆見積計算機", "ko": "프리랜서 시급 & 프로젝트 견적 계산기"}, "time-tracker": {"en": "Freelancer Time Tracker & Billable Log", "es": "Cronómetro y Registro de Horas Facturables", "pt": "Rastreador de Tempo e Horas Faturáveis", "fr": "Suivi du Temps & Heures Facturables", "de": "Zeiterfassung & Abrechnungs-Log", "it": "Timer Ore Lavorate e Registro Fatturabile", "id": "Pelacak Waktu & Log Jam Kerja Freelancer", "ja": "フリーランス工数タイマー＆請求CSV出力", "ko": "프리랜서 시간 추적기 & 청구용 CSV 로그"}, "word-counter": {"en": "Word Counter & Case Converter", "es": "Contador de Palabras y Mayúsculas", "pt": "Contador de Palavras e Conversor", "fr": "Compteur de Mots & Convertisseur de Casse", "de": "Wortzähler & Schreibweisen-Konverter", "it": "Contatore Parole e Convertitore Testo", "id": "Penghitung Kata & Pengubah Huruf", "ja": "文字数カウント＆テキスト変換", "ko": "글자수 세기 & 대소문자 변환기"}, "utm-builder": {"en": "UTM Campaign Link Builder", "es": "Generador de Enlaces UTM (GA4)", "pt": "Gerador de Links UTM (GA4)", "fr": "Générateur de Liens UTM (GA4)", "de": "UTM-Kampagnenlink-Generator", "it": "Generatore Link UTM per Campagne", "id": "Pembuat Tautan Kampanye UTM", "ja": "UTMパラメータURL生成＆CSV管理", "ko": "UTM 캠페인 링크 빌더 & CSV 내보내기"}};
+
+  // Capture pristine initial document BEFORE any user interaction or DOM mutation
+  var __ZP_RAW_DOC__ = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+  var currentLang = "en";
+
+  function normText(s) { return (s || "").replace(/\s+/g, " ").trim(); }
+
+  function detectInitialLang() {
+    try {
+      var qp = new URLSearchParams(window.location.search).get("lang");
+      if (qp && ZP_LOCALES.indexOf(qp) !== -1) return qp;
+    } catch (e) {}
+    if (ZP_LOCKED_LANG && ZP_LOCALES.indexOf(ZP_LOCKED_LANG) !== -1) return ZP_LOCKED_LANG;
+    if (!ZP_OFFLINE_STANDALONE) {
+      try {
+        var saved = localStorage.getItem("zp_tools_lang");
+        if (saved && ZP_LOCALES.indexOf(saved) !== -1) return saved;
+      } catch (e) {}
+    }
+    return "en";
+  }
+
+  function applyLang(lang) {
+    if (ZP_LOCALES.indexOf(lang) === -1) lang = "en";
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    var ch = ZP_CHROME[lang] || ZP_CHROME.en;
+    var meta = ZP_TOOL_META[lang] || ZP_TOOL_META.en;
+    document.title = meta.name + " | Zanpath Tools";
+
+    // 1. Update chrome texts
+    document.querySelectorAll("[data-zp-chrome]").forEach(function(el) {
+      var k = el.getAttribute("data-zp-chrome");
+      if (ch[k]) el.textContent = ch[k];
+    });
+
+    // 2. Update related tool links
+    document.querySelectorAll("[data-zp-tool-link]").forEach(function(el) {
+      var sl = el.getAttribute("data-zp-tool-link");
+      if (ZP_NAMES[sl] && ZP_NAMES[sl][lang]) el.textContent = ZP_NAMES[sl][lang];
+    });
+
+    // 3. Update Zanpath.com locale links
+    var zpUrl = "https://www.zanpath.com/" + lang + "/?utm_source=tools_zanpath&utm_medium=banner";
+    document.querySelectorAll(".zp-zanpath-link").forEach(function(el) {
+      el.setAttribute("href", zpUrl);
+    });
+
+    // 4. Update portal links with ?lang= when online or absolute URL when offline standalone
+    document.querySelectorAll(".zp-portal-link").forEach(function(el) {
+      var origHref = el.getAttribute("data-zp-orig-href") || el.getAttribute("href") || "/";
+      if (!el.getAttribute("data-zp-orig-href")) el.setAttribute("data-zp-orig-href", origHref);
+      var base = origHref.split("?")[0];
+      if (ZP_OFFLINE_STANDALONE || window.location.protocol === "file:" || !false) {
+        var absBase = base.startsWith("http") ? base : ("https://tools.zanpath.com" + (base.startsWith("/") ? base : "/" + base));
+        el.setAttribute("href", absBase + "?lang=" + lang);
+      } else {
+        el.setAttribute("href", base + "?lang=" + lang);
+      }
+    });
+
+    // 5. Translate ALL tool UI text nodes (including inside <label><input>+text, <strong>, .stat, etc.) losslessly
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    var tnode;
+    while ((tnode = walker.nextNode())) {
+      var p = tnode.parentElement;
+      if (!p) continue;
+      var tag = p.tagName;
+      if (tag === "SCRIPT" || tag === "STYLE" || tag === "TEXTAREA" || tag === "CODE" || tag === "PRE") continue;
+      if (p.closest(".zp-nav") || p.closest(".zp-footer-wrap") || p.hasAttribute("data-zp-chrome")) continue;
+      if (tnode._zpOrig === undefined) {
+        var raw = tnode.nodeValue || "";
+        var trimmed = normText(raw);
+        if (!trimmed || trimmed.length < 2) continue;
+        tnode._zpOrig = trimmed;
+        tnode._zpLead = raw.match(/^\s*/)[0];
+        tnode._zpTrail = raw.match(/\s*$/)[0];
+      }
+      var orig = tnode._zpOrig;
+      if (lang === "en") {
+        tnode.nodeValue = tnode._zpLead + orig + tnode._zpTrail;
+      } else if (ZP_UI[orig] && ZP_UI[orig][lang]) {
+        tnode.nodeValue = tnode._zpLead + ZP_UI[orig][lang] + tnode._zpTrail;
+      } else {
+        tnode.nodeValue = tnode._zpLead + orig + tnode._zpTrail;
+      }
+    }
+
+    // Also localize first H1 & first hero subtitle using ZP_TOOL_META if not matched verbatim
+    var mainH1 = document.querySelector(".hero h1, main h1, .wrap h1, h1");
+    if (mainH1 && !mainH1.closest(".zp-nav")) {
+      var origH1 = mainH1.getAttribute("data-zp-orig") || normText(mainH1.textContent);
+      if (!mainH1.getAttribute("data-zp-orig")) mainH1.setAttribute("data-zp-orig", origH1);
+      if (lang === "en") mainH1.textContent = origH1;
+      else if (ZP_UI[origH1] && ZP_UI[origH1][lang]) mainH1.textContent = ZP_UI[origH1][lang];
+      else mainH1.textContent = meta.name;
+    }
+    var heroP = document.querySelector(".hero p, header .sub, .header p");
+    if (heroP && !heroP.closest(".zp-nav") && !heroP.closest(".zp-footer-wrap")) {
+      var origP = heroP.getAttribute("data-zp-orig") || normText(heroP.textContent);
+      if (!heroP.getAttribute("data-zp-orig")) heroP.setAttribute("data-zp-orig", origP);
+      heroP.textContent = (lang === "en") ? origP : meta.desc;
+    }
+
+    document.querySelectorAll("input[placeholder], textarea[placeholder]").forEach(function(el) {
+      var orig = el.getAttribute("data-zp-orig-ph");
+      if (orig === null) {
+        orig = el.getAttribute("placeholder") || "";
+        el.setAttribute("data-zp-orig-ph", orig);
+      }
+      if (lang === "en") el.setAttribute("placeholder", orig);
+      else if (ZP_UI[orig] && ZP_UI[orig][lang]) el.setAttribute("placeholder", ZP_UI[orig][lang]);
+      else el.setAttribute("placeholder", orig);
+    });
+
+    var sel = document.getElementById("zpLangSelect");
+    if (sel) sel.value = lang;
+
+    try {
+      if (!ZP_OFFLINE_STANDALONE) localStorage.setItem("zp_tools_lang", lang);
+      if (window.location.protocol.indexOf("http") === 0 && window.history && window.history.replaceState) {
+        var u = new URL(window.location.href);
+        u.searchParams.set("lang", lang);
+        window.history.replaceState(null, "", u.toString());
+      }
+    } catch (e) {}
+  }
+
+  window.zpApplyLang = applyLang;
+
+  window.zpDownloadOfflineTool = function() {
+    var lang = currentLang || "en";
+    var ch = ZP_CHROME[lang] || ZP_CHROME.en;
+    var meta = ZP_TOOL_META[lang] || ZP_TOOL_META.en;
+    var mLang = new RegExp("/\\*" + "ZP_LANG_START" + "\\*/\"[^\"]*\"/\\*" + "ZP_LANG_END" + "\\*/");
+    var mOff = new RegExp("/\\*" + "ZP_OFFLINE_START" + "\\*/(true|false)/\\*" + "ZP_OFFLINE_END" + "\\*/");
+    var out = __ZP_RAW_DOC__;
+    out = out.replace(mLang, "/*" + "ZP_LANG_START" + "*/" + JSON.stringify(lang) + "/*" + "ZP_LANG_END" + "*/");
+    out = out.replace(mOff, "/*" + "ZP_OFFLINE_START" + "*/true/*" + "ZP_OFFLINE_END" + "*/");
+    out = out.replace(/<html\b[^>]*>/i, '<html lang="' + lang + '">');
+    out = out.replace(/<title>[^<]*<\/title>/i, "<title>" + meta.name.replace(/</g, "&lt;") + " (" + lang.toUpperCase() + ") | Zanpath Offline</title>");
+    var blob = new Blob([out], {type: "text/html;charset=utf-8"});
+    var a = document.createElement("a");
+    a.download = "zanpath-" + ZP_SLUG + "-" + lang + ".html";
+    a.href = URL.createObjectURL(blob);
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function() { URL.revokeObjectURL(a.href); }, 2000);
+    var toast = document.getElementById("zpToast");
+    if (toast) {
+      toast.textContent = ch.download_done || ("Downloaded offline tool (" + lang.toUpperCase() + ")");
+      toast.style.display = "block";
+      clearTimeout(window.__zpToastT);
+      window.__zpToastT = setTimeout(function() { toast.style.display = "none"; }, 4200);
+    }
+  };
+
+  var sel = document.getElementById("zpLangSelect");
+  if (sel) {
+    sel.addEventListener("change", function(e) { applyLang(e.target.value); });
+  }
+  applyLang(detectInitialLang());
+})();
+</script>
+<!-- ZP_BOTTOM_END -->
 </body>
 </html>
